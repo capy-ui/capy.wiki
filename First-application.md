@@ -20,7 +20,7 @@ pub fn main() !void {
 }
 ```
 It ensures the backend has all its initialization done, for example the GTK+ backend must call `gtk_init` before being able to use any of its functions.  
-Unlike other libraries, zgt should be imported with `usingnamespace` to avoid repeating `zgt.` for *every* widget.
+Unlike other libraries, zgt should be imported with `usingnamespace` to avoid repeating `zgt.` for *every* widget. However this is not necessary and the library still works using  `const zgt = @import("zgt");`.
 
 ## Creating a window
 

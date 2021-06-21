@@ -39,8 +39,8 @@ window.show();
 window.run();
 ```
 Running this will show an empty window.  
-The `window.set()` is used to add widgets (buttons, containers, labels, ...) to your window.  
-In this tutorial, we will use the `Button` widget to see how to initialize a widget.
+The `window.set()` is used to set the primary widget (a button, a label, ... or more usually a container) to your window.  
+We will use the `Button` widget to see how to initialize a widget.
 
 First, in `zgt` you create a widget using a function and not using struct initialisation. So it would look like `Button( something here )`.
 Widgets are configured using a single struct that is always placed first. For now, we will only use the `label` field from `Button`'s configuration struct.

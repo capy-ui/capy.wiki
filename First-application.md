@@ -3,20 +3,14 @@
 ## Entry Point
 
 A basic `zgt` application contains a `run()` function instead of the usual `main()` function. Thus we can start with this code:
-```zig
-usingnamespace @import("zgt");
 
-pub fn run() !void {
-    
-}
-```
 
 The above code is equivalent to:
 ```zig
-usingnamespace @import("zgt");
+const zgt = @import("zgt");
 
 pub fn main() !void {
-    try zgtBackend.init();
+    try zgt.backend.init();
 }
 ```
 Using `run()` or `zgtBackend.init()` initializes the backend. For example the GTK+ backend must call `gtk_init` before using any of its functions.

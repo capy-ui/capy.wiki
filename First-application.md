@@ -13,8 +13,7 @@ pub fn main() !void {
     try zgt.backend.init();
 }
 ```
-Using `run()` or `zgtBackend.init()` initializes the backend. For example the GTK+ backend must call `gtk_init` before using any of its functions.
-Unlike other libraries, zgt can be be imported with `usingnamespace` to avoid repeating `zgt.` for *every* widget. However this is not necessary and the library still works using  `const zgt = @import("zgt");`.
+Using `zgt.backend.init()` initializes the backend. For example the GTK+ backend must call `gtk_init` before using any of its functions, the win32 backend must get the `HINSTANCE` and init ComCtl, ...
 
 ## Creating a window
 

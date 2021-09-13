@@ -21,7 +21,7 @@ To create a window that will contain widgets we will add, you must
 1. Create a window using `Window.init()`
 2. (Optionally) Resize the window using `window.resize(u32, u32)`
 3. Show the window with `window.show()`
-4. Start the event loop with `window.run()`
+4. Start the event loop with `zgt.runEventLoop()`
 
 This can be written in code as
 ```zig
@@ -29,7 +29,7 @@ var window = try Window.init();
 
 window.resize(800, 600);
 window.show();
-window.run();
+zgt.runEventLoop();
 ```
 Running this will show an empty window.  
 The `window.set()` is used to set the primary widget (a button, a label, ... or more usually a container) to your window.  

@@ -16,9 +16,9 @@ If you want to use the [zigmod](https://github.com/nektro/zigmod) package manage
 ```sh
 zigmod init
 ```
-Then open in any editor the newly generated `zig.mod` file and add in dependencies:
+Then open in any editor the newly generated `zig.mod` file and add in dev dependencies:
 ```yaml
-dependencies:
+dev_dependencies:
     - src: git https://github.com/zenith391/zgt
       version: commit-4cae2ea
 ```

@@ -8,11 +8,15 @@ A basic `zgt` application contains a `run()` function instead of the usual `main
 The above code is equivalent to:
 ```zig
 const zgt = @import("zgt");
+pub usingnamespace zgt.cross_platform;
 
 pub fn main() !void {
     try zgt.backend.init();
 }
 ```
+The use of `pub usingnamespace zgt.cross_platform;` is useful for making your GUI work on some platform with
+different ways of workings (think WebAssembly)
+
 Using `zgt.backend.init()` initializes the backend. For example the GTK+ backend must call `gtk_init` before using any of its functions, the win32 backend must get the `HINSTANCE` and init ComCtl, ...
 
 ## Creating a window

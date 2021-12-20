@@ -33,6 +33,9 @@ zgt.runEventLoop();
 ```
 
 Running this will show an empty window.  
+
+![An empty window on KDE (Linux)](https://raw.githubusercontent.com/zenith391/zgt/master/.github/empty_window.png)
+
 Also note the `zgt.runEventLoop()` line, which is required to start the event loop so the application
 can listen to the OS and not have an unresponsive window.
 
@@ -40,12 +43,12 @@ This is nice, but an empty window is as useful as an unwearable shoe. So adding 
 logical step.  
 For that, we can use the `window.set()` function and the `Button` widget to see how to initialize a widget.
 
-First, in `zgt` you create a widget using a function and not using struct initialisation. So it would look like `Button( something here )`.
-Widgets are configured using a single struct that is always placed first. For now, we will only use the `label` field from `Button`'s configuration struct.
+First, in `zgt` you create a widget using a function. So for a button, we would use `Button( something here )`.
+Widgets are configured using a single struct that is always placed first. For now, we will only use the `label` field.
 
-Using Zig's anonymous struct literal, we can easily have a labelled button `Button(.{ .label = "A Button" })`. Then we just need to put that button as argument to the `try window.set(anywidget)` function. Note that in the documentation, `anywidget`, which is implemented using `anytype`, refers to any widget constructed with their function or the [Widget](https://github.com/zenith391/zgt/wiki/Widget) type.
+This means we can easily have a labelled button `Button(.{ .label = "A Button" })`. Then we just need to put that button as argument to the `try window.set(anywidget)` function. Note that in the documentation, `anywidget`, which is implemented using `anytype`, refers to any widget constructed with their function or the [Widget](https://github.com/zenith391/zgt/wiki/Widget) type.
 
-In sum, the below code that must be before `window.show()` and `window.run()` does what was explained above:
+So let's set `zgt.Button(.{ .label = "A Button" })` as our window's widget:
 ```zig
 window.resize(800, 600);
 try window.set(
@@ -54,3 +57,4 @@ try window.set(
 window.show();
 ```
 
+![A window with a button saying "A Button" on KDE (Linux)](https://raw.githubusercontent.com/zenith391/zgt/master/.github/window_with_a_button.png)

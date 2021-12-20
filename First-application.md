@@ -25,7 +25,7 @@ Now it might be interesting for the program to actually do something, like displ
 
 For that we can init a window, set its size and display it. For example:
 ```zig
-var window = try Window.init();
+var window = try zgt.Window.init();
 
 window.resize(800, 600);
 window.show();

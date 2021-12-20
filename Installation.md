@@ -1,30 +1,18 @@
-# Get Started
+# Installation
 
 This section will help you installing and being ready to use `zgt` on your computer, which is necessary before using it.
 
-## Linux
-
-On Linux, execute the following commands to make a project directory and initialize it with default `build.zig` and source code:
+Create a new folder which will contain your zgt project, and open the Command Prompt or another terminal emulator and type:
 ```sh
-mkdir new-project && cd new-project
 zig init-exe
 ```
-You have two ways to install zgt for your project: zigmod or manually.
+Don't forget to press Enter after each command!
 
-### Using zigmod
-If you want to use the [zigmod](https://github.com/nektro/zigmod) package manager, you can execute the following commands:
+Before proceeding, you must first install the [zigmod](https://github.com/nektro/zigmod) package manager.
+Then you can execute the following commands:
 ```sh
 zigmod init
-```
-Then open in any editor the newly generated `zig.mod` file and add in dev dependencies:
-```yaml
-dev_dependencies:
-    - src: git https://github.com/zenith391/zgt
-      version: commit-4cae2ea
-```
-
-And then you can run this command to fetch all dependencies:
-```sh
+zigmod aq add 1/zenith391/zgt
 zigmod fetch
 ```
-Don't forget to follow the instructions on the [zigmod wiki](https://github.com/nektro/zigmod/blob/master/docs/commands/fetch.md#adding-depszig-to-your-buildzig) to change `build.zig`
+Finally, you need to follow the instructions on the [zigmod wiki](https://github.com/nektro/zigmod/blob/master/docs/commands/fetch.md#adding-depszig-to-your-buildzig) to change `build.zig`

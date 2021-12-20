@@ -47,8 +47,10 @@ Using Zig's anonymous struct literal, we can easily have a labelled button `Butt
 
 In sum, the below code that must be before `window.show()` and `window.run()` does what was explained above:
 ```zig
+window.resize(800, 600);
 try window.set(
     Button(.{ .label = "A Button" })
 );
+window.show();
 ```
 

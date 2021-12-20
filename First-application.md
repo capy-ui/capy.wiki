@@ -14,6 +14,11 @@ different ways of workings (think WebAssembly)
 
 Using `zgt.backend.init()` initializes the backend. For example the GTK+ backend must call `gtk_init` before using any of its functions, the win32 backend must get the `HINSTANCE` and init ComCtl, ...
 
+To execute your application, you have to type the following command
+```sh
+zig build run
+```
+
 ## Creating a window
 
 Now it might be interesting for the program to actually do something, like displaying a window
@@ -26,6 +31,7 @@ window.resize(800, 600);
 window.show();
 zgt.runEventLoop();
 ```
+
 Running this will show an empty window.  
 Also note the `zgt.runEventLoop()` line, which is required to start the event loop so the application
 can listen to the OS and not have an unresponsive window.

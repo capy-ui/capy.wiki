@@ -1,11 +1,6 @@
 # Creating your first application
 
-## Entry Point
-
-A basic `zgt` application contains a `run()` function instead of the usual `main()` function. Thus we can start with this code:
-
-
-The above code is equivalent to:
+The most basic zgt application is just a typical Zig program with a few lines required for zgt to work. For example:
 ```zig
 const zgt = @import("zgt");
 pub usingnamespace zgt.cross_platform;
@@ -21,13 +16,9 @@ Using `zgt.backend.init()` initializes the backend. For example the GTK+ backend
 
 ## Creating a window
 
-To create a window that will contain widgets we will add, you must
-1. Create a window using `Window.init()`
-2. (Optionally) Resize the window using `window.resize(u32, u32)`
-3. Show the window with `window.show()`
-4. Start the event loop with `zgt.runEventLoop()`
+Now it might be interesting for the program to actually do something, like displaying a window
 
-This can be written in code as
+For that we can init a window, set its size and display it. For example:
 ```zig
 var window = try Window.init();
 
@@ -36,8 +27,12 @@ window.show();
 zgt.runEventLoop();
 ```
 Running this will show an empty window.  
-The `window.set()` is used to set the primary widget (a button, a label, ... or more usually a container) to your window.  
-We will use the `Button` widget to see how to initialize a widget.
+Also note the `zgt.runEventLoop()` line, which is required to start the event loop so the application
+can listen to the OS and not have an unresponsive window.
+
+This is nice, but an empty window is as useful as an unwearable shoe. So adding a button seems like the next
+logical step.  
+For that, we can use the `window.set()` function and the `Button` widget to see how to initialize a widget.
 
 First, in `zgt` you create a widget using a function and not using struct initialisation. So it would look like `Button( something here )`.
 Widgets are configured using a single struct that is always placed first. For now, we will only use the `label` field from `Button`'s configuration struct.

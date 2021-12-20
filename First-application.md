@@ -49,7 +49,7 @@ In sum, the below code that must be before `window.show()` and `window.run()` do
 ```zig
 window.resize(800, 600);
 try window.set(
-    Button(.{ .label = "A Button" })
+    zgt.Button(.{ .label = "A Button" })
 );
 window.show();
 ```

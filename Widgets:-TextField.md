@@ -1,4 +1,4 @@
-A button can be a push button.
+Editable one-line text input box.
 
 ## Instantiation function
 ```zig

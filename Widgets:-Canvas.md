@@ -21,3 +21,5 @@ None
 Name | Description
 ---- | -----------
 `preferredSize` | Optional `Size` giving the preferred size of the canvas
+
+*Note: `preferredSize` has not yet been migrated to use DataWrapper*

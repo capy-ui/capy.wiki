@@ -64,7 +64,7 @@ Animations snapshot the current value of the data wrapper and take a given amoun
 
 It can be used like so:
 ```zig
-test.animate(zgt.Easings.InOut, 1000);
+testStruct.int.animate(zgt.Easings.InOut, 1000);
 ```
 where the duration is in milliseconds.
 

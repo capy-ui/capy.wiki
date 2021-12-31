@@ -1,29 +1,23 @@
-A button can be a push button.
+Arbitrary size area on which the application may draw any content.
+
+It also has the particularity of being the only component on which the
+draw handler works.
 
 ## Instantiation function
+Example:
 ```zig
-Button(.{ .label = "Test Label" })
+Canvas(.{})
+    .addDrawHandler(drawCanvas);
 ```
 Config is a struct of the following type:
 ```zig
-struct {
-    /// The label the button will take. For example, if this is 'Test',
-    /// the user will see a button which, at the center, has the text 'Test'
-    label: [:0]const u8 = "",
-    /// The callback that will be called when the button is pressed
-    onclick: ?fn(button: *Button_Impl) = null
-};
+struct {};
 ```
 
 ## Functions
-Name | Description
----- | -----------
-`fn getLabel() [:0]const u8` | Gets the label
-`fn setLabel(label: [:0]const u8) void` | Sets the label
-
-*Note: `label` hasn't been migrated to a DataWrapper yet and thus isn't a property.*
+None
 
 ## Properties
 Name | Description
 ---- | -----------
-`enabled` | Whether the button can be pressed or not, defaults to `true`. *This is not yet implemented in backend.*
+`preferredSize` | Optional `Size` giving the preferred size of the canvas

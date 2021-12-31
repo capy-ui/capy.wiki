@@ -2,7 +2,7 @@ A button can be a push button.
 
 ## Instantiation function
 ```zig
-Button(.{ .label = "Test Label" })
+TextField(.{})
 ```
 Config is a struct of the following type:
 ```zig

@@ -14,3 +14,16 @@ struct {
     onclick: ?fn(button: *Button_Impl) = null
 };
 ```
+
+## Functions
+Name | Description
+---- | -----------
+`fn getLabel() [:0]const u8` | Gets the label
+`fn setLabel(label: [:0]const u8) void` | Sets the label
+
+*Note: `label` hasn't been migrated to a DataWrapper yet and thus isn't a property.*
+
+## Properties
+Name | Description
+---- | -----------
+`enabled` | Whether the button can be pressed or not, defaults to `true`. *This is not yet implemented in backend.*

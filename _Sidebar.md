@@ -3,7 +3,9 @@
 - Getting Started
   - [Installation](https://github.com/zenith391/zgt/wiki/Installation)
   - [A first application](https://github.com/zenith391/zgt/wiki/First-application)
-- [Widgets](https://github.com/zenith391/zgt/wiki/Widgets)
+- [[Widgets|Widgets]]
+- [[Data binding and properties|DataWrappers]]
+- Built-in components
   - [[Button|Widgets: Button]]
   - [[Label|Widgets: Label]]
   - [[TextField|Widgets: TextField]]

@@ -1,4 +1,4 @@
-A button can be a push button.
+Label only containing text for the user to view.
 
 ## Instantiation function
 ```zig

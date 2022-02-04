@@ -1,0 +1,2 @@
+- [Ulysses](https://github.com/g-w1/ulysses): tool for creating [ulysses pacts](https://en.wikipedia.org/wiki/Ulysses_pact)
+- [Bottom Zig GUI](https://github.com/zenith391/bottom-zig-gui): a GUI encoder and decoder for [Bottom encoding](https://github.com/bottom-software-foundation/spec)

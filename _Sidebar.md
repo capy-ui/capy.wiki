@@ -5,6 +5,7 @@
   - [A first application](https://github.com/zenith391/zgt/wiki/First-application)
 - [[Widgets|Widgets]]
 - [[Data binding and properties|DataWrappers]]
+- [[Made with zgt|Made with zgt]]
 - Built-in components
   - [[Button|Widgets: Button]]
   - [[Label|Widgets: Label]]

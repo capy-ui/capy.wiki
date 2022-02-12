@@ -47,8 +47,8 @@ testStruct.int.set(3);
 ```
 will print
 ```
-value is now 3
 value is now 5
+value is now 3
 ```
 
 ## Binding

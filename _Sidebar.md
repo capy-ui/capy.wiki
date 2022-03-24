@@ -17,4 +17,5 @@
     - [Row](https://github.com/zenith391/zgt/wiki/Widgets:-Containers#Row)
     - [Column](https://github.com/zenith391/zgt/wiki/Widgets:-Containers#Column)
     - [Stack](https://github.com/zenith391/zgt/wiki/Widgets:-Containers#Stack)
+  - [[Tabs|Widgets: Tabs]]
 - [[Custom Components|Custom Components]]

@@ -43,7 +43,7 @@ Name | Description
 `fn getUserdata(comptime T: type)` | Returns the userdata as a pointer of type T (e.g. `*u32` or `*const Widget`)
 `fn getWidget() ?*Widget` | If the component is associated with a (generic) Widget, returns it
 `fn getParent() ?*Container_Impl` | Returns the direct parent of this component, or null if it doesn't have one. The result is Container_Impl and not Widget as only a Container can be the parent of other components.
-`fn getRoot() ?*Container_Impl` | Go up the widget tree (by taking the parent) until we're on a widget with no parent, that is, the root, and returns it. The widget tree's root is usually the one that was set with `window.set()`. Returns null if the component is unparented.
+`fn getRoot() ?*Container_Impl` | Goes up the widget tree (by taking the parent) until we're on a widget with no parent, that is, the root, and returns it. The widget tree's root is usually the one that was set with `window.set()`. Returns null if the component is unparented.
 
 Each component also shares the following properties (alongside their respective `get`, `set` and `bind` functions):
 Name | Description

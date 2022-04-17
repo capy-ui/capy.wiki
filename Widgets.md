@@ -52,3 +52,17 @@ Name | Description
 `alignX: ?f64` | If there is more available size than preferred size and the widget is not expanded,this will determine where will the widget be located horizontally.
 `alignY: ?f32` | If there is more available size than preferred size and the widget is not expanded,this will determine where will the widget be located vertically.
 `name: ?[]const u8` | The name of the widget. It is generally used for the `Container.get()` method. *Note it doesn't have a `bindName` method*
+
+## Handlers
+Every component can also have multiple handlers for different kinds of events.
+
+(`T` is the type of the component)
+Name | Callback type | Description
+---- | ------------- | -----------
+`addClickHandler` | `fn (widget: *T) anyerror!void` | Called on button click (only for Button)
+`addDrawHandler` | `fn (widget: *T, ctx: *Canvas_Impl.DrawContext) anyerror!void` | Called when needing to draw (only for Canvas)
+`addMouseButtonHandler` | `fn (widget: *T, button: MouseButton, pressed: bool, x: u32, y: u32) anyerror!void` | Called when a mouse button is pressed (`pressed = true`) or released (`pressed = false`)
+`addMouseMotionHandler` | `fn (widget: *T, x: u32, y: u32) anyerror!void` | Called when the mouse is moved
+`addScrollHandler` | `fn (widget: *T, dx: f32, dy: f32) anyerror!void` | Called when the mouse wheel has moved, indicating scroll. Unit of `dx` and `dy` is arbitrary but usually is in number of 'ticks' or 'lines' scrolled
+`addResizeHandler` | `fn (widget: *T, size: Size) anyerror!void` | Called when the component is resized
+`addKeyTypeHandler` | `fn (widget: *T, key: []const u8) anyerror!void` | Called when a character is pressed. `key` is the UTF-8 encoding of the character

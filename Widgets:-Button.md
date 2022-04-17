@@ -15,6 +15,17 @@ struct {
 };
 ```
 
+## Example
+```zig
+fn onButtonClicked(button: *zgt.Button_Impl) !void {
+    button.setLabel("Stop!");
+}
+
+try window.set(
+    zgt.Button(.{ .label = "Click Me", .onclick = onButtonClicked })
+);
+```
+
 ## Functions
 Name | Description
 ---- | -----------

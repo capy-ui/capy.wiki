@@ -6,6 +6,7 @@
 - [[Widgets|Widgets]]
 - [[Data binding and properties|DataWrappers]]
 - [[Made with zgt|Made with zgt]]
+- [[Why use 'true' native UI ?||Why use 'true' native UI ?]]
 - Built-in components
   - [[Button|Widgets: Button]]
   - [[Label|Widgets: Label]]

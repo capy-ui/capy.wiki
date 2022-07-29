@@ -1,1 +1,1 @@
-Welcome to the zgt wiki!
+Welcome to the Capy wiki!

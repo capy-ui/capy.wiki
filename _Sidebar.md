@@ -1,4 +1,4 @@
-[capy](https://github.com/zenith391/capy/wiki): a GUI library in Zig
+[Capy](https://github.com/zenith391/capy/wiki): a GUI library in Zig
 
 - Getting Started
   - [Installation](https://github.com/zenith391/zgt/wiki/Installation)

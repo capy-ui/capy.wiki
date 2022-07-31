@@ -21,3 +21,5 @@ Because GUIs are complex, it's just the reality, and because the UI toolkit isn'
 - **No branding**: You won't be able to force your design to your user
 
 zgt also handles seamless cross-compilation despite using native UI toolkit, you can compile to Windows from Linux.
+
+As a conclusion, I'm probably harsh and biased, but UX is much more important than UI. That is UI doesn't work alone, UI should help UX. Hence the term UI/UX. So stop making beautiful UIs that confuse users and let them have consistency, so that they don't have to relearn patterns for every app. Because applications are made for the users, not for the sake of being made quick and dirty. 

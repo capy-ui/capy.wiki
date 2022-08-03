@@ -5,7 +5,7 @@
   - [A first application](https://github.com/zenith391/zgt/wiki/First-application)
 - [[Widgets|Widgets]]
 - [[Data binding and properties|DataWrappers]]
-- [[Made with zgt|Made with zgt]]
+- [[Made with Capy|Made with Capy]]
 - [[Why use 'true' native UI ?|Why use 'true' native UI ?]]
 - Built-in components
   - [[Button|Widgets: Button]]

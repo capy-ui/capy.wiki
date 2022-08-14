@@ -1,8 +1,8 @@
 # Creating your first application
 
-The most basic Capy application is just a typical Zig program with a few lines required for zgt to work. For example:
+The most basic Capy application is just a typical Zig program with a few lines required for Capy to work. For example:
 ```zig
-const capy = @import("xapy");
+const capy = @import("capy");
 pub usingnamespace capy.cross_platform;
 
 pub fn main() !void {
@@ -59,4 +59,4 @@ window.show();
 
 ![A window with a button saying "A Button" on KDE (Linux)](https://raw.githubusercontent.com/zenith391/zgt/master/.github/window_with_a_button.png)
 
-For how to use zgt to make more things, you can look at the [available examples](https://github.com/zenith391/zgt/tree/master/examples) which feature animations ([colors.zig](https://github.com/zenith391/zgt/blob/master/examples/colors.zig)), custom components example ([graph.zig](https://github.com/zenith391/zgt/blob/master/examples/graph.zig)), and a [simple calculator](https://github.com/zenith391/zgt/blob/master/examples/calculator.zig).
+For how to use Capy to make more things, you can look at the [available examples](https://github.com/zenith391/zgt/tree/master/examples) which feature animations ([colors.zig](https://github.com/zenith391/zgt/blob/master/examples/colors.zig)), custom components example ([graph.zig](https://github.com/zenith391/zgt/blob/master/examples/graph.zig)), and a [simple calculator](https://github.com/zenith391/zgt/blob/master/examples/calculator.zig).

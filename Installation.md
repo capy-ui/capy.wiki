@@ -4,11 +4,12 @@ This section will help you installing and being ready to use `capy` on your comp
 
 ## Use in a new project
 
-All you'll have to do is copy the [zig-template](https://github.com/zenith391/capy-template) and follow build instructions
-in the [`README.md`](https://github.com/capy-ui/zig-template/blob/main/README.md).
+### GitHub
 
-To do that, go to the [zig-template repository](https://github.com/zenith391/capy-template) and click the green 'Use this template' button
-and then create your reposity as you would usually do on GitHub.
+All you have to do is to go to the [zig-template repository](https://github.com/zenith391/capy-template)
+and click the green 'Use this template' button and then create your reposity as you would usually do on GitHub.
+
+### Other git hosting provider
 
 Otherwise, if you wish to use any other git hosting provider (such as [sourcehut](https://sr.ht))
 you can execute the following commands in a newly created repository:

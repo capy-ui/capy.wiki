@@ -4,6 +4,8 @@ This section will help you installing and being ready to use `capy` on your comp
 
 ## Use in a new project
 
+**First step is to install the [zigmod](https://github.com/nektro/zigmod) package manager.**
+
 ### GitHub
 
 All you have to do is to go to the [zig-template repository](https://github.com/zenith391/capy-template)
@@ -15,10 +17,9 @@ Otherwise, if you wish to use any other git hosting provider (such as [sourcehut
 you can execute the following commands in a newly created repository:
 ```
 wget https://github.com/capy-ui/zig-template/archive/refs/heads/main.zip
-unzip main.zip
-rm main.zip
-mv zig-template-main/* .
-rm -r zig-template-main
+unzip main.zip && rm main.zip
+mv zig-template-main/* . && rm -r zig-template-main
+zigmod fetch
 ```
 
 ## Use in an existing project

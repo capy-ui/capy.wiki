@@ -2,11 +2,25 @@
 
 This section will help you installing and being ready to use `capy` on your computer, which is necessary before using it.
 
-**If you're starting a new project,
-simply clone [capy-template](https://github.com/zenith391/capy-template)
-and follow build instructions**
+## Use in a new project
 
-Otherwise if you're adding capy to an already existing project:  
+All you'll have to do is copy the [zig-template](https://github.com/zenith391/capy-template) and follow build instructions
+in the [`README.md`](https://github.com/capy-ui/zig-template/blob/main/README.md).
+
+To do that, go to the [zig-template repository](https://github.com/zenith391/capy-template) and click the green 'Use this template' button
+and then create your reposity as you would usually do on GitHub.
+
+Otherwise, if you wish to use any other git hosting provider (such as [sourcehut](https://sr.ht))
+you can execute the following commands in a newly created repository:
+```
+wget https://github.com/capy-ui/zig-template/archive/refs/heads/main.zip
+unzip main.zip
+rm main.zip
+mv zig-template-main/* .
+rm -r zig-template-main
+```
+
+## Use in an existing project
 
 Before proceeding, you must first install the [zigmod](https://github.com/nektro/zigmod) package manager.
 Then, in the folder of your project,

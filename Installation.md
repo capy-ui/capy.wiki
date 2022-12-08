@@ -33,6 +33,7 @@ Before proceeding, you must first install the [zigmod](https://github.com/nektro
 Then, in the folder of your project,
 you can execute the following commands:
 ```sh
+zig init-exe
 zigmod init
 ```
 In your `build.zig`, add:

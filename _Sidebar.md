@@ -2,5 +2,5 @@
 ---
 
 - [Getting Started](https://capy-ui.org/docs/getting-started/overview)
-- [API Reference](https://capy-ui.org/docs/api-reference/)
+- [API Reference](https://capy-ui.org/docs/category/api-reference/)
 - [Documentation](https://capy-ui.org/docs/getting-started/overview)

@@ -1,22 +1,5 @@
 [Capy](https://github.com/zenith391/capy/wiki): a GUI library in Zig
 
-- Getting Started
-  - [Installation](https://github.com/zenith391/zgt/wiki/Installation)
-  - [A first application](https://github.com/zenith391/zgt/wiki/First-application)
-- [[Widgets|Widgets]]
-- [[Data binding and properties|DataWrappers]]
-- [[Made with Capy|Made with Capy]]
-- [[Why use 'true' native UI ?|Why use 'true' native UI ?]]
-- Built-in components
-  - [[Button|Widgets: Button]]
-  - [[Label|Widgets: Label]]
-  - [[TextField|Widgets: TextField]]
-  - [[TextArea|Widgets: TextArea]]
-  - [[Canvas|Widgets: Canvas]]
-  - [[Rect|Widgets: Rect]]
-  - [[Containers|Widgets: Containers]]
-    - [Row](https://github.com/zenith391/zgt/wiki/Widgets:-Containers#Row)
-    - [Column](https://github.com/zenith391/zgt/wiki/Widgets:-Containers#Column)
-    - [Stack](https://github.com/zenith391/zgt/wiki/Widgets:-Containers#Stack)
-  - [[Tabs|Widgets: Tabs]]
-- [[Custom Components|Custom Components]]
+- [Getting Started](https://capy-ui.org/docs/getting-started/overview)
+- [API Reference](https://capy-ui.org/docs/api-reference/)
+- [Documentation](https://capy-ui.org/docs/getting-started/overview)
